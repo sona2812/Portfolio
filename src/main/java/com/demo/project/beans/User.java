@@ -6,6 +6,7 @@ import jakarta.persistence.Id;
 import jakarta.persistence.GeneratedValue;
 //import org.hibernate.annotations.IdGeneratorType;
 
+//User entity class
 
 @Entity
 public class User {
